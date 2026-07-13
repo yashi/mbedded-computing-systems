@@ -1,0 +1,12 @@
+site:
+  title: Embedded Computing Systems
+  start_page: embedded-computing-systems::index.adoc
+
+content:
+  sources:
+    - url: .
+      branches: HEAD
+
+ui:
+  bundle:
+    url: https://github.com/spacecubics/sc-docs-ui/releases/download/v1.4/ui-bundle.zip

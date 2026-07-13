@@ -1,0 +1,261 @@
+= Embedded Computing Systems
+
+This repository contains the source files for
+_Embedded Computing Systems_, a book about the technologies and engineering
+principles used to build onboard computers and other embedded computing
+systems.
+
+The book follows the complete computing stack, from electrical signals and
+digital logic to processors, operating systems, device drivers, and
+applications.
+
+== Purpose
+
+Embedded systems are often explained as a collection of separate subjects:
+
+* digital electronics
+* computer architecture
+* microcontrollers and SoCs
+* FPGA design
+* printed circuit boards
+* operating systems
+* device drivers
+* application software
+
+In practice, an embedded computer works only when all of these layers are
+designed and integrated as one system.
+
+This book aims to provide a connected understanding of those layers. It
+explains not only how each technology works, but also how decisions made in
+one layer affect the others.
+
+Onboard computers are used as the primary examples because they make these
+relationships especially visible. They must combine limited resources,
+real-time behavior, reliability, power constraints, environmental tolerance,
+and long operational lifecycles.
+
+== Intended readers
+
+The book is intended for engineers and students who want to understand
+embedded computing systems as complete systems rather than as isolated
+hardware or software components.
+
+It may be useful to:
+
+* software engineers who need to understand the hardware below the operating
+  system
+* hardware engineers who need to understand how software uses the system they
+  design
+* FPGA engineers who work at the boundary between hardware and software
+* embedded systems engineers who want a broader view of the complete stack
+* engineers entering the field of onboard computer development
+* students studying computer architecture, electronics, or embedded systems
+
+The book does not assume that the reader is already an expert in all of these
+areas. Necessary concepts are introduced as they become relevant, with
+additional reference material provided in the appendices.
+
+== Educational approach
+
+The book uses a multi-pass structure.
+
+=== First pass: Tour the complete system
+
+The first pass follows an embedded computer from physical devices to
+applications.
+
+Its purpose is to give the reader a map of the complete system before
+individual subjects are examined in detail.
+
+The reader first encounters transistors, digital logic, memory, buses,
+processors, programmable logic, circuit boards, boot mechanisms, operating
+systems, device drivers, and applications as parts of one connected system.
+
+This pass emphasizes relationships and overall behavior rather than detailed
+implementation.
+
+=== Second pass: Understand the mechanisms
+
+The second pass returns to the same layers and explains their fundamental
+mechanisms in greater depth.
+
+Topics include electrical signals, combinational and sequential logic,
+clocks, resets, memory hierarchies, buses, instruction execution, interrupts,
+MCUs, SoCs, FPGAs, peripheral interfaces, printed circuit boards, boot
+mechanisms, operating systems, hardware description, and device drivers.
+
+The goal is to understand why the system behaves as it does, not merely how
+to use a particular device or software framework.
+
+=== Third pass: Examine cross-cutting concerns
+
+Many important embedded-system properties cannot be designed within a single
+layer.
+
+The third pass therefore addresses concerns that affect the entire system,
+including:
+
+* real-time behavior
+* power and thermal design
+* reliability and fault tolerance
+* radiation effects
+* security
+* debugging and observability
+* testing and verification
+* software updates
+* maintainability and lifecycle management
+
+These subjects require coordinated decisions across hardware, firmware,
+operating systems, and applications.
+
+=== Reconnecting the layers through case studies
+
+The final part applies the preceding concepts to complete systems.
+
+Case studies show how individual design choices interact and how a real
+onboard computer is assembled from the technologies covered in earlier
+parts.
+
+The intent is not to present one universally correct architecture. Instead,
+the examples illustrate how requirements, constraints, and tradeoffs lead to
+different system designs.
+
+== Scope
+
+The book focuses on the engineering of embedded computing systems, especially
+systems in which hardware and software must be considered together.
+
+It covers:
+
+* digital hardware and basic electronics
+* processor and system architecture
+* microcontrollers, SoCs, and FPGAs
+* memory and peripheral interfaces
+* printed circuit board considerations
+* boot and initialization
+* operating systems and real-time systems
+* device drivers and hardware description
+* application interaction with hardware
+* system reliability, security, and verification
+* onboard computer design examples
+
+The book is not intended to replace specialized references for semiconductor
+physics, analog circuit design, HDL language syntax, operating-system
+internals, or spacecraft systems engineering.
+
+Instead, it provides the conceptual connections needed to understand how
+those specialized fields contribute to a working embedded computer.
+
+== Book structure
+
+Each major part of the book is represented by an Antora module.
+
+[cols="1,2",options="header"]
+|===
+|Module
+|Purpose
+
+|`ROOT`
+|Information about the book and guidance for the reader
+
+|`tour`
+|A first tour through the complete embedded computing system
+
+|`mechanisms`
+|Detailed explanations of the fundamental mechanisms
+
+|`cross-cutting`
+|Design concerns that span multiple hardware and software layers
+
+|`case-studies`
+|Complete onboard computer and embedded-system examples
+
+|`appendices`
+|Reference material, terminology, notation, and supporting concepts
+
+|`shared`
+|Shared partials, examples, images, and other reusable source material
+|===
+
+The current planned table of contents is maintained in `OUTLINE.adoc`.
+
+`OUTLINE.adoc` includes planned material that may not yet exist in the
+published navigation. It is a working document and may be removed once the
+book is complete and the published navigation fully represents the final
+structure.
+
+This README records the longer-lived editorial and educational intent of the
+book. Structural changes should preserve that intent or update this document
+to explain the revised approach.
+
+== Repository layout
+
+[source,text]
+----
+.
+├── README.adoc
+├── OUTLINE.adoc
+├── AGENTS.md
+├── antora.yml
+└── modules/
+    ├── ROOT/
+    ├── tour/
+    ├── mechanisms/
+    ├── cross-cutting/
+    ├── case-studies/
+    ├── appendices/
+    └── shared/
+----
+
+`README.adoc`::
+Describes the purpose, scope, audience, and educational design of the book.
+
+`OUTLINE.adoc`::
+Records the current planned table of contents, including material that has not
+yet been written.
+
+`AGENTS.md`::
+Defines repository and writing rules for automated agents and contributors.
+
+`antora.yml`::
+Defines the Antora component and the order of the module navigation files.
+
+`modules/`::
+Contains the book source files, navigation files, images, examples, and
+partials.
+
+== Navigation and outline
+
+The navigation files under `modules/*/nav.adoc` describe pages that currently
+exist and are included in the generated documentation.
+
+`OUTLINE.adoc` describes the intended structure, including planned and
+unwritten material.
+
+The two therefore serve different purposes:
+
+* `OUTLINE.adoc` is the working plan.
+* `nav.adoc` files are the published navigation.
+
+When a planned page is added, the corresponding outline entry and navigation
+file should remain consistent.
+
+== Building the book
+
+The book is built with Antora.
+
+The Antora playbook and UI may be maintained separately from this repository.
+This repository contains the Antora component sources defined by
+`antora.yml`.
+
+Refer to the playbook repository for the exact build command, content source
+configuration, and UI configuration.
+
+== Project status
+
+The book is under active development.
+
+Its structure, terminology, and examples may change as the material is
+written and reviewed. The overall objective should remain stable: to explain
+embedded computing systems as complete systems whose hardware and software
+layers must be understood together.

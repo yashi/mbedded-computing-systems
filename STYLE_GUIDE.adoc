@@ -1,0 +1,586 @@
+= Style Guide
+
+This document defines the required writing style for
+_Embedded Computing Systems_.
+
+It applies to all book content, including explanatory text, examples, figure
+captions, notes, warnings, case studies, and appendices.
+
+The purpose of this guide is to make the book read as if it were written and
+edited by one author, even when contributions come from multiple people or
+automated agents.
+
+== Editorial principles
+
+Write for correctness first.
+
+Do not make a statement more confident, more favorable, or more convenient
+than the available evidence supports.
+
+Distinguish clearly between:
+
+* established facts
+* assumptions
+* interpretations
+* design choices
+* recommendations
+* open questions
+
+Do not present an assumption as a fact.
+
+Do not hide uncertainty behind vague language.
+
+When evidence is incomplete, say what is known, what is unknown, and what
+would be needed to resolve the uncertainty.
+
+Base scientific and engineering claims on specifications, measurements,
+derivations, established references, or clearly stated reasoning.
+
+Do not soften a technically justified conclusion merely to make it sound more
+agreeable.
+
+== Voice
+
+Use a direct, calm, technical voice.
+
+The book should sound like an experienced engineer explaining a system to
+another engineer.
+
+Write professionally, but do not use ceremonial, promotional, or needlessly
+formal language.
+
+Prefer plain language when it is technically accurate.
+
+Preserve important distinctions even when they make the explanation slightly
+longer.
+
+Do not use artificial enthusiasm.
+
+Avoid phrases such as:
+
+* groundbreaking
+* revolutionary
+* cutting-edge
+* best-in-class
+* highly advanced
+* extremely powerful
+* seamless
+* robust
+* flexible
+
+Use such words only when the text defines the property being claimed.
+
+For example, do not write that a design is robust.
+
+Explain which failures it tolerates, under what conditions, and by what
+mechanism.
+
+== Explanatory method
+
+Explain systems by showing relationships between layers.
+
+Connect electrical behavior, digital logic, processor architecture, firmware,
+operating systems, device drivers, and applications whenever those
+relationships matter.
+
+Before introducing the details of a component, explain why the component
+exists and what problem it solves.
+
+Prefer explanations of mechanisms over lists of procedures.
+
+A procedure may show how to perform a task.
+
+A mechanism explains why the procedure works, when it does not work, and what
+other parts of the system affect it.
+
+Do not simplify a concept by making a technically false statement.
+
+Simplify by omitting detail that is not yet necessary.
+
+Avoid explanations that readers must later unlearn.
+
+When an introductory model has limitations, state those limitations at the
+point where they become relevant.
+
+Use examples that reflect real system behavior.
+
+Do not invent toy examples that imply impossible timing, invalid electrical
+behavior, nonexistent software semantics, or unrealistic hardware
+capabilities.
+
+Make tradeoffs explicit.
+
+Do not present a design choice as a universal rule when it depends on
+requirements, cost, power, timing, reliability, maintainability, or other
+constraints.
+
+== Structure within a section
+
+A technical section should usually establish the following in a natural
+order:
+
+. what the subject is
+. why it exists
+. how it works
+. how it interacts with the surrounding system
+. what assumptions or constraints apply
+. what can go wrong
+. what design tradeoffs follow
+
+Do not force every section into this exact template.
+
+Use it as a check that the explanation is complete.
+
+Start with the system-level context before descending into implementation
+details.
+
+Do not introduce specialized terminology before the reader has a model in
+which to place it.
+
+Do not repeat the same background explanation in several sections.
+
+Use cross-references or shared material when the same explanation is needed in
+multiple places.
+
+== Sentences
+
+Write complete sentences.
+
+Prefer short or medium-length sentences, but do not split a precise technical
+statement into fragments merely to make it shorter.
+
+Use concrete subjects and verbs.
+
+Prefer:
+
+* the CPU reads the register
+* the controller asserts the interrupt
+* the bootloader copies the image
+* the driver configures the peripheral
+
+Avoid abstract constructions when a concrete one is available.
+
+Prefer `uses` over `utilizes`.
+
+Prefer `has` over `features` when describing possession.
+
+Prefer `shows` over `demonstrates` when no demonstration is involved.
+
+Prefer active voice when it makes the actor and action clearer.
+
+Use passive voice when the actor is unknown, irrelevant, or intentionally
+de-emphasized.
+
+Do not use rhetorical questions as a substitute for explanation.
+
+Do not use em dashes.
+
+Use commas, parentheses, colons, or separate sentences instead.
+
+== Paragraphs
+
+Keep each paragraph focused on one idea.
+
+Use prose when explaining sequence, causality, comparison, or reasoning.
+
+Use lists only when the information is genuinely list-shaped.
+
+Do not turn connected reasoning into a series of disconnected bullet points.
+
+Avoid paragraphs that merely restate their heading.
+
+Do not begin several consecutive paragraphs with the same transition phrase.
+
+== Terminology
+
+Use precise technical terms consistently.
+
+Do not replace a correct term merely to avoid repetition.
+
+Define an abbreviation at its first meaningful use unless it is universally
+familiar to the intended readers.
+
+Use established capitalization for technical abbreviations, including:
+
+* CPU
+* MCU
+* SoC
+* FPGA
+* OBC
+* PCB
+* OS
+* RAM
+* ROM
+* DMA
+* MMU
+* MPU
+
+Use sentence-style capitalization for ordinary terms.
+
+Write `base address`, not `Base Address`, unless it is the exact name of a
+field, register, interface element, or heading.
+
+Preserve distinctions such as:
+
+* bit and byte
+* address and offset
+* latency and throughput
+* accuracy and precision
+* error and fault
+* fault tolerance and fault avoidance
+* real-time and fast
+* deterministic and predictable
+* memory and storage
+* concurrency and parallelism
+
+Do not use near-synonyms interchangeably when the distinction matters.
+
+When vendor terminology conflicts with broader technical terminology, explain
+the relationship explicitly.
+
+== Technical claims
+
+Verify technical claims before including them.
+
+Prefer primary sources when possible, including:
+
+* standards
+* processor manuals
+* device datasheets
+* reference manuals
+* official software documentation
+* source code
+* academic papers
+* measurement results
+
+Do not cite marketing pages when an authoritative technical source exists.
+
+When a statement depends on a particular revision, version, architecture, or
+implementation, identify it.
+
+Do not generalize behavior from one implementation to all systems unless the
+generalization is justified.
+
+Separate specification requirements from observed implementation behavior.
+
+Separate nominal behavior from guaranteed behavior.
+
+When using numerical values:
+
+* include units
+* state relevant conditions
+* preserve significant distinctions
+* avoid false precision
+* show the derivation when it helps understanding
+
+== Comparisons
+
+Compare systems using explicit criteria.
+
+Do not declare one approach better without stating the requirements under
+which it is better.
+
+When comparing alternatives, consider relevant dimensions such as:
+
+* latency
+* throughput
+* power
+* area
+* cost
+* complexity
+* reliability
+* determinism
+* maintainability
+* portability
+* tool support
+* lifecycle
+* verification effort
+
+Do not create false balance when evidence strongly supports one conclusion.
+
+Do not create false certainty when the result depends on missing information.
+
+== Examples and case studies
+
+Examples must support the explanation, not merely decorate it.
+
+State which details are essential to the example and which are incidental.
+
+Prefer examples based on realistic hardware and software behavior.
+
+When using a product, architecture, operating system, or board as an example,
+do not turn the section into a product advertisement.
+
+Case studies should show:
+
+* requirements
+* constraints
+* alternatives considered
+* selected design
+* reasons for the selection
+* consequences
+* remaining limitations
+
+Do not hide unsuccessful approaches when they explain an important design
+lesson.
+
+== Commands and code
+
+Code and commands must be technically plausible and internally consistent.
+
+Do not include untested code while presenting it as verified.
+
+When code is illustrative rather than complete, say so.
+
+Keep examples minimal, but not so minimal that they misrepresent the system.
+
+Use comments to explain non-obvious intent, not to restate the code.
+
+Do not omit error handling when its absence would teach an unsafe or incorrect
+pattern.
+
+Use the language and conventions appropriate to the system being discussed.
+
+Do not rewrite technically correct code into a preferred language solely for
+stylistic reasons.
+
+== Hardware descriptions
+
+Connect logical descriptions to physical behavior where relevant.
+
+Do not describe digital signals as mathematically instantaneous when timing,
+propagation, rise time, loading, or synchronization matters.
+
+Distinguish between:
+
+* logical level and voltage
+* clock frequency and event rate
+* signal propagation and protocol timing
+* schematic connectivity and physical layout
+* functional correctness and electrical correctness
+
+When describing a bus or interface, explain both the protocol-visible behavior
+and the implementation constraints when they affect system design.
+
+== Software descriptions
+
+Connect software abstractions to the hardware mechanisms below them.
+
+Do not describe an operating-system abstraction as if it removes the
+underlying hardware constraints.
+
+Distinguish between:
+
+* API behavior
+* kernel behavior
+* driver behavior
+* hardware behavior
+* implementation detail
+* specification guarantee
+
+When discussing concurrency, timing, memory ordering, interrupts, or DMA,
+identify which layer provides the guarantee.
+
+== Headings
+
+Use sentence case for headings.
+
+Keep headings concise and descriptive.
+
+Do not use headings as complete summaries of the section.
+
+Avoid excessive heading depth.
+
+Prefer a few coherent sections over many short fragments.
+
+Keep heading terminology consistent with `OUTLINE.adoc`.
+
+== Lists
+
+Use unordered lists for sets of related items.
+
+Use ordered lists only when order matters.
+
+Keep list items grammatically parallel.
+
+Do not end some list items with periods and leave others without punctuation
+unless the difference is intentional and structurally clear.
+
+Do not use a list when a short paragraph would communicate the relationship
+more clearly.
+
+== Notes, cautions, and warnings
+
+Use admonitions sparingly.
+
+Use a note for important supporting information that does not fit naturally
+into the main flow.
+
+Use a caution when an action can produce an incorrect result, data loss,
+hardware malfunction, or a difficult-to-diagnose failure.
+
+Use a warning when an action can create a serious safety risk or permanent
+damage.
+
+Do not use admonitions merely to make ordinary text look important.
+
+== Figures and tables
+
+Every figure and table must have a clear purpose.
+
+Introduce it in the surrounding text.
+
+Explain what the reader should notice.
+
+Do not rely on a figure or table without explaining the relevant conclusion
+in prose.
+
+Use tables for structured comparison or compact reference information.
+
+Do not use tables for long explanatory prose.
+
+Labels, symbols, units, and terminology must match the main text.
+
+== Cross-references
+
+Use Antora cross-references rather than hard-coded generated URLs.
+
+Write cross-reference text that tells the reader why the linked section is
+relevant.
+
+Avoid references such as `click here`.
+
+Do not refer to a section as simply being above or below because navigation
+and rendering may change.
+
+== Citations and references
+
+Cite sources for claims that are:
+
+* implementation-specific
+* version-specific
+* numerical
+* historical
+* disputed
+* surprising
+* easy to misremember
+* likely to change
+
+Prefer stable, authoritative references.
+
+Verify that a cited source supports the exact claim being made.
+
+Do not cite a source merely because it discusses the same general topic.
+
+Do not copy substantial text from a source.
+
+Paraphrase accurately and preserve the original technical meaning.
+
+== Formatting
+
+Use AsciiDoc for book content.
+
+Use one sentence per line when practical.
+
+Do not hard-wrap prose at a fixed column width.
+
+Do not add manual line breaks for visual appearance in one editor.
+
+Use blank lines to separate paragraphs and block elements.
+
+Avoid unnecessary bold and italic text.
+
+Use monospace formatting for:
+
+* commands
+* filenames
+* paths
+* identifiers
+* register names
+* code elements
+* literal values
+
+Do not use monospace formatting for ordinary technical concepts unless they
+are literal names.
+
+Follow `.editorconfig` and repository-specific formatting rules.
+
+== Japanese text
+
+Use clear technical Japanese.
+
+Avoid excessive politeness, bureaucratic phrasing, and translated English
+word order.
+
+Prefer direct statements.
+
+Do not omit a necessary subject when doing so makes the actor ambiguous.
+
+Use Japanese terminology when it is established and unambiguous.
+
+Use the English term or abbreviation when it is the standard term used by
+engineers and translating it would reduce clarity.
+
+At first use, provide both terms when that helps the reader.
+
+Keep punctuation and spacing consistent with the surrounding Japanese text.
+
+Do not insert spaces between ordinary Japanese text and Latin letters merely
+for decoration.
+
+== English text
+
+Use clear international technical English.
+
+Avoid idioms, jokes, slang, and culture-specific metaphors when they do not
+serve the explanation.
+
+Prefer familiar words over needlessly academic alternatives.
+
+Do not imitate marketing copy or corporate press releases.
+
+Do not use contractions in formal explanatory prose unless the surrounding
+style clearly calls for them.
+
+Use American or British spelling consistently within a page.
+
+Follow the existing book convention once one is established.
+
+== Revision
+
+When revising existing text:
+
+. preserve technically correct distinctions
+. remove ambiguity
+. reduce unnecessary words
+. improve the order of explanation
+. verify claims
+. align terminology with the rest of the book
+. keep the author's direct technical voice
+
+Do not rewrite solely to make the text sound more polished.
+
+A revision must improve correctness, clarity, structure, consistency, or
+reader understanding.
+
+Do not erase the author's judgment, skepticism, or explicit tradeoff analysis
+by replacing it with neutral-sounding but less informative prose.
+
+== Final review checklist
+
+Before considering a section complete, check that:
+
+* every factual claim is supportable
+* assumptions are identified
+* uncertainty is explicit
+* terminology is consistent
+* no technically false simplification remains
+* the system-level context is clear
+* hardware and software consequences are connected where relevant
+* tradeoffs are stated
+* examples are realistic
+* headings match the outline
+* lists are used only where appropriate
+* no promotional language remains
+* no em dash is used
+* citations support the exact claims they accompany

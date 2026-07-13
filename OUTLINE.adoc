@@ -1,0 +1,111 @@
+= Outline
+
+This document records the current planned structure of
+_Embedded Computing Systems_.
+
+It includes parts and sections that may not yet exist in the published
+navigation. It is a working table of contents and may be removed once the
+book is complete and the final navigation fully represents the structure.
+
+== 第0部 本書について
+
+Antora module: `ROOT`
+
+* 本書の目的
+* 対象範囲
+* 想定読者
+* 本書の読み方
+* 表記、前提、約束事
+
+== 第1部 OBCを一周する
+
+Antora module: `tour`
+
+物理デバイスからアプリケーションまでを、一度すばやく通して見る。
+
+* トランジスタ
+* デジタル論理
+* メモリ
+* バス
+* CPU、MCU、SoC
+* FPGA
+* 回路基板
+* ブート
+* OS
+* デバイスドライバ
+* アプリケーション
+
+ここでは個々の技術を深掘りするより、各層がどのようにつながって
+一台の計算機になるかを理解する。
+
+== 第2部 基本メカニズム
+
+Antora module: `mechanisms`
+
+第1部で通過した各技術を、基本原理から掘り下げる。
+
+* 電気信号とトランジスタ
+* 組み合わせ回路と順序回路
+* クロック、リセット、状態
+* メモリと記憶階層
+* アドレスとバス
+* CPUと命令実行
+* 割り込みと例外
+* MCU、SoC、FPGA
+* 周辺回路とI/O
+* プリント基板
+* ブート機構
+* OSとスケジューリング
+* Device Treeとハードウェア記述
+* デバイスドライバ
+* アプリケーションからハードウェアまでの経路
+
+== 第3部 横断的な設計課題
+
+Antora module: `cross-cutting`
+
+単一の層だけでは完結せず、ハードウェアからアプリケーションまでを
+横断する課題を扱う。
+
+* リアルタイム性
+* 電力と熱
+* 信頼性とフォルトトレランス
+* 放射線
+* セキュリティ
+* デバッグと可観測性
+* 試験と検証
+* ソフトウェア更新
+* 保守性とライフサイクル
+
+== 第4部 OBCの実例
+
+Antora module: `case-studies`
+
+個別技術を再び一つのシステムとしてつなぎ直す。
+
+* 小さな教育用コンピュータ
+* MCUベースの組込みシステム
+* FPGAベースのSoC
+* LinuxとZephyrを使うAMPシステム
+* 宇宙機搭載計算機
+* Space CubicsのOBCを題材とした実例
+
+== 付録
+
+Antora module: `appendices`
+
+* 前提となる数学と電子工学
+* 用語集
+* 記号と表記
+* 単位
+* 規格と仕様書
+* 参考文献
+* 学習経路
+
+== 共通素材
+
+Antora module: `shared`
+
+複数の部から共有する画像、部分文書、コード例などを置く。
+
+これは本文の部ではないため、ナビゲーションには追加しない。
