@@ -242,14 +242,32 @@ file should remain consistent.
 
 == Building the book
 
-The book is built with Antora.
+The book is built with Antora using `antora-playbook.yml` in this repository.
+The build requires Node.js and `npx`.
+The first build also requires network access to obtain Antora and the
+configured UI bundle if they are not already available locally.
 
-The Antora playbook and UI may be maintained separately from this repository.
-This repository contains the Antora component sources defined by
-`antora.yml`.
+From the repository root, remove any previous output and build the site:
 
-Refer to the playbook repository for the exact build command, content source
-configuration, and UI configuration.
+[source,console]
+----
+$ rm -rf build
+$ npx antora --fetch antora-playbook.yml
+----
+
+Antora writes the generated site to `build/site`.
+
+To inspect the generated site in a browser, serve that directory with Python:
+
+[source,console]
+----
+$ python -m http.server 8002 -d build/site
+----
+
+Open `http://localhost:8002/` and stop the server with kbd:[Ctrl+C] after inspection.
+
+The component descriptor is `antora.yml`.
+The UI bundle is maintained separately and is selected by `antora-playbook.yml`.
 
 == Project status
 
