@@ -224,6 +224,22 @@ Defines the Antora component and the order of the module navigation files.
 Contains the book source files, navigation files, images, examples, and
 partials.
 
+== Local AI context
+
+Authors may place temporary task descriptions, screenshots, notes, and other
+material for AI-assisted work in `ai-context/`.
+Git ignores this directory.
+Its contents are local working material, not part of the book or its
+authoritative project documentation.
+
+Do not store secrets, credentials, export-controlled data, or confidential
+customer information in this directory.
+An ignored file is not private and may be read by an AI tool or another tool
+operating in the working tree.
+
+Before completing a change, move any requirements, decisions, sources, or
+assets that must be preserved into the appropriate tracked project file.
+
 == Navigation and outline
 
 The navigation files under `modules/*/nav.adoc` describe pages that currently
