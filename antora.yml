@@ -3,3 +3,4 @@ title: Embedded Computing Systems
 version: ~
 nav:
   - modules/ROOT/nav.adoc
+  - modules/cross-cutting/nav.adoc

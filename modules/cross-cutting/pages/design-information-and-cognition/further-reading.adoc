@@ -1,0 +1,55 @@
+= 次に読む資料
+
+このページでは、xref:design-information-and-cognition/index.adoc[設計情報の表現と認知負荷]で使った主要な資料と、それぞれが直接に支える範囲を示す。
+これらの資料は、プルアップ抵抗の向きを直接比較した実験ではない。
+認知科学の一般的な知見、表現に関する分析、設計論を、工学上の作図規約そのものの実証と混同せずに読む必要がある。
+
+== 作業記憶とチャンク
+
+Nelson Cowan, “The Magical Number 4 in Short-Term Memory: A Reconsideration of Mental Storage Capacity,” _Behavioral and Brain Sciences_, 24(1), 2001, pp. 87–114. https://doi.org/10.1017/S0140525X01003922[DOI]::
+認知心理学における短期記憶容量のレビューである。
+従来の「7±2」を固定した容量として扱えない理由、リハーサルや長期記憶の寄与を統制した研究、チャンクの大きさと個数の区別を読むとよい。
+作業中に扱える情報へ容量上の制約があり、チャンクが見かけ上の処理単位に関係するという論点には直接的な根拠を与える。
+回路図の配置や特定の作図規約の効果は検証していない。
+
+John Sweller, “Cognitive Load During Problem Solving: Effects on Learning,” _Cognitive Science_, 12(2), 1988, pp. 257–285. https://doi.org/10.1207/s15516709cog1202_4[DOI]::
+教育心理学と認知科学にまたがる、認知負荷理論の初期の論文である。
+手段目標分析を使う問題解決が処理容量を占有し、スキーマの獲得に使える容量へ影響するというモデルと実験を扱う。
+問題解決と学習における認知負荷の論点には直接的だが、設計レビュー一般や回路図の向きを直接検証した資料ではない。
+この章では用語の背景を確認する資料として使い、個別規約の効果をこの論文から断定していない。
+
+== 図的表現
+
+Jill H. Larkin and Herbert A. Simon, “Why a Diagram is (Sometimes) Worth Ten Thousand Words,” _Cognitive Science_, 11(1), 1987, pp. 65–100. https://doi.org/10.1111/j.1551-6708.1987.tb00863.x[DOI]::
+認知科学と情報表現に関する論文である。
+情報として等価な文章的表現と図的表現の情報処理モデルを比較し、図が関連情報を同じ位置にまとめること、位置による索引、知覚的な推論が探索や推論へ与える影響を分析している。
+図が特定の課題で探索や推論を効率化できる仕組みには直接的な根拠を与える。
+題名の“Sometimes”が示す条件を含めて読む必要があり、図が常に文章より優れることや、特定の回路図規約の効果を示す資料ではない。
+
+== パターンとパターン言語
+
+Christopher Alexander, Sara Ishikawa, and Murray Silverstein, _A Pattern Language: Towns, Buildings, Construction_, Oxford University Press, 1977. https://global.oup.com/academic/product/a-pattern-language-9780195019193[出版社情報]::
+建築と環境設計に関するパターン言語の原著である。
+個々のパターンが、繰り返し現れる設計問題、その議論、一般化した解決をどのように記述するかを確認できる。
+複数のパターンが関係を持つ体系として言語を構成する点が、この章の規約体系に対する類推の基礎になる。
+回路図や組み込みシステムの表現を対象とした資料ではないため、社内規約への展開は原著の構造を参考にした設計上の提案である。
+
+Christopher Alexander, _The Timeless Way of Building_のオンラインアーカイブ. https://www.patternlanguage.com/archive/timeless.html[PatternLanguage.com]::
+建築設計論の歴史的資料であり、Alexanderが明示的なパターンの秩序だった体系をlanguageと呼ぶ文脈を確認するために使える。
+個別規則とパターン言語を区別し、パターン同士の関係を含めて考える論点を補う。
+この資料も回路図規約の有効性を直接に証明するものではない。
+
+== ソフトウェアのデザインパターン
+
+Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides, _Design Patterns: Elements of Reusable Object-Oriented Software_, Addison-Wesley Professional, 1994. https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610[出版社情報]::
+オブジェクト指向ソフトウェア設計で繰り返し現れる問題に対し、23個のデザインパターンをまとめた書籍である。
+各パターンについて、目的、適用できる状況、構造、協調動作、結果とトレードオフを対応させる記述方法を読むとよい。
+Alexanderらの建築におけるパターンという考え方が、ソフトウェアのクラスやオブジェクト間の構造と相互作用へどのように展開されたかを比較できる。
+一方、この書籍はC++とSmalltalkによるオブジェクト指向設計を主な対象としており、個々のパターンを現在の言語や組み込みシステムへそのまま適用する根拠にはならない。
+また、パターンのカタログを読むことと、問題、文脈、解決、パターン間の関係を備えたパターン言語を構築することは区別する必要がある。
+
+== 適用範囲
+
+この章で参照した範囲では、プルアップ抵抗を上向きに描く場合と横向きに描く場合の理解速度、誤読率、レビューでの検出率を直接比較した研究は確認できなかった。
+したがって、上向きの配置は、作業記憶と図的表現に関する一般的な知見、および一貫した工学表現が探索を助けるという設計判断に基づく作図規約として扱う。
+効果を定量的に主張するには、対象読者、回路の複雑さ、比較条件、評価指標を定めた実験が別途必要である。

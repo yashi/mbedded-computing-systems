@@ -1,0 +1,4 @@
+= 横断的な設計課題
+
+* xref:design-information-and-cognition/index.adoc[設計情報の表現と認知負荷]
+** xref:design-information-and-cognition/further-reading.adoc[次に読む資料]
