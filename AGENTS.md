@@ -137,6 +137,13 @@ For any structural change:
 6. Update the relevant `modules/*/nav.adoc` file only for pages that exist.
 7. Update `README.adoc` only when the persistent editorial intent changes.
 
+When adding the first published page for a planned module, check whether the
+module's `nav.adoc` is registered in `antora.yml`.
+Add the navigation file to `antora.yml` in the order defined by `README.adoc`
+and `OUTLINE.adoc` if it is not already registered.
+A page can be present in the generated site without appearing in the
+component navigation, so a successful build alone does not verify navigation.
+
 Do not use `nav.adoc` as a substitute for `OUTLINE.adoc`.
 
 Do not remove planned sections from `OUTLINE.adoc` merely because they have
@@ -205,10 +212,83 @@ Use AsciiDoc for book source files.
   directory.
 - Do not duplicate substantial text across modules when a shared include is
   appropriate.
+- Store published raster images in WebP format.
 - Do not use em dashes.
 
 Follow `.editorconfig` and existing repository conventions where they are more
 specific and do not conflict with `STYLE_GUIDE.adoc`.
+
+## Building and validation
+
+Run the local Antora build from the repository root with:
+
+```console
+rm -rf build
+npx antora --fetch antora-playbook.yml
+```
+
+The generated site is written to `build/site`.
+If browser inspection is necessary, serve it locally with:
+
+```console
+python -m http.server 8002 -d build/site
+```
+
+Do not leave the HTTP server running after validation.
+
+After adding a module or navigation entry, inspect the generated top page and
+confirm that the new entry appears in the component navigation.
+Also confirm that generated pages contain the expected cross-references and
+image paths.
+
+`git diff` and `git diff --stat` do not show untracked files.
+Use `git status --short` and inspect new files explicitly when validating a
+change that creates files.
+
+## Commit messages and trailers
+
+Follow the
+[Linux kernel patch-submission guidance][linux-submitting-patches]
+and the
+[Zephyr contribution guidelines][zephyr-contribution-guidelines]
+for commit-message practice.
+
+- Start the subject with an appropriate subsystem or area followed by a colon.
+- Write the subject in the imperative mood and do not end it with a period.
+- Keep the subject concise.
+- Explain why the change is needed before describing implementation details.
+- Wrap commit-message body lines to at most 72 characters.
+- Keep trailers together at the end of the message after one blank line.
+
+Commits require the human contributor's Developer Certificate of Origin
+sign-off in this form:
+
+```text
+Signed-off-by: Real Name <email@example.com>
+```
+
+An automated agent must not invent or add a human `Signed-off-by` trailer
+without the human contributor's explicit authorization.
+The final `Signed-off-by` must identify the human who submits the change.
+
+When an AI coding assistant contributed to the change, follow the
+[Linux kernel AI-assistant guidance][linux-coding-assistants]
+and its attribution format:
+
+```text
+Assisted-by: AGENT_NAME:MODEL_VERSION [OPTIONAL_SPECIALIZED_TOOLS]
+```
+
+Do not write an AI assistant as a name and email address.
+List only specialized analysis tools in this trailer, not ordinary development
+tools such as Git, compilers, build tools, or editors.
+Place `Assisted-by` before the submitting human's final `Signed-off-by`.
+
+Before committing, inspect the complete staged diff with
+`git diff --cached`, run `git diff --cached --check`, and confirm with
+`git status --short` that the staged set contains exactly the intended files.
+Do not stage, commit, amend, or push unless the current task explicitly
+authorizes that action.
 
 ## Scope discipline
 
@@ -265,3 +345,7 @@ Check that:
 - reusable content is not unnecessarily duplicated
 - no promotional or vague wording remains
 - no em dash is used
+
+[linux-submitting-patches]: https://docs.kernel.org/process/submitting-patches.html
+[linux-coding-assistants]: https://docs.kernel.org/process/coding-assistants.html
+[zephyr-contribution-guidelines]: https://docs.zephyrproject.org/latest/contribute/guidelines.html
