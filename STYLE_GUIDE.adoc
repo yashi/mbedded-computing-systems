@@ -49,6 +49,14 @@ another engineer.
 Write professionally, but do not use ceremonial, promotional, or needlessly
 formal language.
 
+Do not include a sales pitch.
+
+When discussing a company product, including a Space Cubics product, limit
+the description to relevant technical facts.
+
+Do not close a product description with praise, exaggeration, or a
+promotional formula such as `〜が特徴です`.
+
 Prefer plain language when it is technically accurate.
 
 Preserve important distinctions even when they make the explanation slightly
@@ -173,7 +181,7 @@ de-emphasized.
 
 Do not use rhetorical questions as a substitute for explanation.
 
-Do not use em dashes.
+Do not use em dashes or double hyphens as punctuation.
 
 Use commas, parentheses, colons, or separate sentences instead.
 
@@ -509,6 +517,13 @@ Follow `.editorconfig` and repository-specific formatting rules.
 
 Use clear technical Japanese.
 
+Write Japanese book prose in the polite `です・ます` style.
+
+Plans, outlines, and writing notes are exceptions.
+
+Write these as noun phrases or in the plain style, using endings such as
+`目標とする` and `示す` instead of the polite style.
+
 Avoid excessive politeness, bureaucratic phrasing, and translated English
 word order.
 
@@ -525,8 +540,14 @@ At first use, provide both terms when that helps the reader.
 
 Keep punctuation and spacing consistent with the surrounding Japanese text.
 
-Do not insert spaces between ordinary Japanese text and Latin letters merely
-for decoration.
+Insert one ASCII space between Japanese text and an English word.
+
+Also insert one ASCII space before and after inline code and commands.
+
+Do not insert a space between inline code or a command and punctuation that
+immediately follows it.
+
+Use the ASCII `(` and `)` characters for parentheses.
 
 == English text
 
@@ -581,6 +602,11 @@ Before considering a section complete, check that:
 * examples are realistic
 * headings match the outline
 * lists are used only where appropriate
-* no promotional language remains
-* no em dash is used
+* Japanese book prose uses the polite style, except for plans, outlines, and
+  writing notes
+* Japanese text uses the required spacing around English words, inline code,
+  and commands
+* Japanese text uses ASCII parentheses
+* no promotional language or sales pitch remains
+* no em dash or double hyphen is used as punctuation
 * citations support the exact claims they accompany
