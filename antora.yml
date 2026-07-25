@@ -4,3 +4,4 @@ version: ~
 nav:
   - modules/ROOT/nav.adoc
   - modules/cross-cutting/nav.adoc
+  - modules/appendices/nav.adoc

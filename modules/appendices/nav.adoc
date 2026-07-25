@@ -1,0 +1,4 @@
+= 付録
+
+* 不揮発性メモリとストレージ
+** xref:nonvolatile-memory-and-storage/nor-flash-memory.adoc[NOR 型フラッシュメモリ]
