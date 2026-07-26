@@ -1,4 +1,6 @@
 = 付録
 
+* アナログI/O
+** xref:analog-io/adc.adoc[ADC]
 * 不揮発性メモリとストレージ
 ** xref:nonvolatile-memory-and-storage/nor-flash-memory.adoc[NOR 型フラッシュメモリ]
